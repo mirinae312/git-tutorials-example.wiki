@@ -9,4 +9,4 @@
 # 문서링크
 [naver](http://www.naver.com)
 
-[[문서2]]
+[[test]]
